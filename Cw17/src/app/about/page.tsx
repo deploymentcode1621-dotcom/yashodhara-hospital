@@ -19,9 +19,9 @@ import { doctor, site } from "@/data/site";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "About Yashodhara Urology Center & Multispeciality Hospital, Latur – serving patients since 2015 with advanced, ethical and compassionate urology care by Dr. Dhiraj Hedda.",
+    "About Yashodhara Urology Centre & Multispeciality Hospital, Latur – serving patients since 2015 with advanced, ethical and compassionate urology care by Dr. Dhiraj Hedda.",
   alternates: { canonical: "/about" },
-  openGraph: { title: "About Yashodhara Hospital, Latur", url: "/about" },
+  openGraph: { title: "About Yashodhara Urology Centre & Multispeciality Hospital, Latur", url: "/about" },
 };
 
 /* ------------------------------------------------------------------
@@ -93,7 +93,7 @@ const principles = [
   {
     n: "02",
     title: "Advanced & Minimally Invasive Care",
-    text: "Endoscopic procedures such as PCNL, URSL, ESWL, PURIS, TURP and Leser sugeries for faster recovery.",
+    text: "Endoscopic procedures such as PCNL, URSL, ESWL, PURIS, TURP and Laser surgeries for faster recovery.",
   },
   {
     n: "03",
@@ -110,7 +110,7 @@ const principles = [
 const journey = [
   {
     label: "2015",
-    title: "Yashodhara begins serving Latur",
+    title: "Yashodhara Urology Centre & Multispeciality Hospital begins serving Latur",
     text: "The hospital opens its doors to patients in Latur and nearby districts.",
   },
   {
@@ -164,14 +164,17 @@ export default function AboutPage() {
               <span aria-hidden>/</span>{" "}
               <span className="text-plum-700">About Us</span>
             </nav>
-            <p className={`${eyebrow} mt-8`}>About Yashodhara</p>
+            <p className="mt-8 flex items-center gap-3 text-sm font-extrabold uppercase leading-snug tracking-[0.12em] text-brand-red sm:text-base md:text-lg lg:text-xl">
+              <span aria-hidden className="h-0.5 w-10 shrink-0 bg-brand-red" />
+              <span>About {site.name}</span>
+            </p>
             <h1 className="mt-4 text-4xl font-extrabold leading-[1.1] text-plum-900 md:text-5xl">
               Advanced Urological Care.
               <br />
               Built Around <span className="text-accent-600">People.</span>
             </h1>
             <p className="mt-6 max-w-[560px] text-base leading-relaxed text-slate-600 md:text-lg">
-              Yashodhara has provided specialised urological and multispeciality
+              Yashodhara Urology Centre & Multispeciality Hospital has provided specialised urological and multispeciality
               care to Latur and surrounding communities since 2015, combining
               advanced technology with compassionate patient care.
             </p>
@@ -197,7 +200,7 @@ export default function AboutPage() {
               <div className="group relative aspect-[5/4] overflow-hidden rounded-3xl shadow-2xl">
                 <Image
                   src={IMG.hero}
-                  alt="Modern operation theatre at Yashodhara Hospital, Latur"
+                  alt="Modern operation theatre at Yashodhara Urology Centre & Multispeciality Hospital, Latur"
                   fill
                   priority
                   sizes="(min-width:1024px) 45vw, 100vw"
@@ -233,7 +236,7 @@ export default function AboutPage() {
               <div className="group relative aspect-[4/3] overflow-hidden rounded-3xl shadow-xl">
                 <Image
                   src={IMG.story}
-                  alt="Yashodhara Urology Center & Multispeciality Hospital, Latur"
+                  alt="Yashodhara Urology Centre & Multispeciality Hospital, Latur"
                   fill
                   sizes="(min-width:1024px) 55vw, 100vw"
                   className="object-cover transition duration-700 group-hover:scale-[1.03]"
@@ -245,7 +248,7 @@ export default function AboutPage() {
               <div className="max-w-[560px] space-y-5 text-base leading-relaxed text-slate-600">
                 <p>
                   <strong className="text-plum-900">Established in 2015</strong>,
-                  Yashodhara is a superspeciality genitourinary centre on
+                  Yashodhara Urology Centre & Multispeciality Hospital is a superspeciality genitourinary centre on
                   Ambajogai Road, treating conditions of the kidney, ureter,
                   bladder, prostate and male reproductive system.
                 </p>
@@ -411,7 +414,7 @@ export default function AboutPage() {
       <section className="bg-white py-20 md:py-28">
         <div className="container-x grid gap-12 lg:grid-cols-[1fr_1.1fr] lg:gap-20">
           <Reveal>
-            <p className={eyebrow}>The Yashodhara Difference</p>
+            <p className={eyebrow}>The {site.name} Difference</p>
             <h2 className={h2}>Care designed around the patient.</h2>
             <p className="mt-6 max-w-[520px] text-xl font-semibold leading-snug text-plum-700 md:text-2xl">
               Technology matters. Expertise matters. But great healthcare begins

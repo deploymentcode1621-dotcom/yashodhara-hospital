@@ -11,9 +11,9 @@ import Reveal from "@/components/Reveal";
 export const metadata: Metadata = {
   title: "Hospital Facilities",
   description:
-    "Operation theatre, endoscopy unit, ESWL lithotripsy, diagnostic services and in-patient care at Yashodhara Urology Hospital, Latur.",
+    "Operation theatre, endoscopy unit, ESWL lithotripsy, diagnostic services and in-patient care at Yashodhara Urology Centre & Multispeciality Hospital, Latur.",
   alternates: { canonical: "/facilities" },
-  openGraph: { title: "Facilities – Yashodhara Hospital, Latur", url: "/facilities" },
+  openGraph: { title: "Facilities – Yashodhara Urology Centre & Multispeciality Hospital, Latur", url: "/facilities" },
 };
 
 /* ------------------------------------------------------------------ */
@@ -168,7 +168,7 @@ export default function FacilitiesPage() {
             <div className="group relative mt-10 aspect-[4/5] overflow-hidden rounded-[1.75rem] bg-gradient-to-br from-primary to-primary/60 shadow-2xl shadow-primary/25 sm:mt-14 sm:aspect-[16/9] sm:rounded-[2.25rem] lg:aspect-[21/9]">
               <Image
                 src={IMG.hero}
-                alt="Operation theatre at Yashodhara Hospital, Latur"
+                alt="Operation theatre at Yashodhara Urology Centre & Multispeciality Hospital, Latur"
                 fill
                 priority
                 sizes="(min-width:1280px) 1200px, 100vw"

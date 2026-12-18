@@ -14,10 +14,10 @@ import { doctor, site, whatsappLink } from "@/data/site";
 import { dentalServices, facilities, gallery, quickCategories, services, whyChoose } from "@/data/content";
 
 export const metadata: Metadata = {
-  title: { absolute: "Yashodhara Urology & Multispeciality Hospital, Latur | Urologist & Andrologist" },
+  title: { absolute: "Yashodhara Urology Centre & Multispeciality Hospital, Latur | Urologist & Andrologist" },
   description: "Complete urology and andrology care in Latur – kidney stone (PCNL, URSL, ESWL), prostate, male infertility and uro-oncology. Dr. Dhiraj Hedda, M.Ch. (Urology). Call 02382-227850.",
   alternates: { canonical: "/" },
-  openGraph: { title: "Yashodhara Urology & Multispeciality Hospital, Latur", description: "Expert urology, andrology and uro-oncology care in Latur.", url: "/" },
+  openGraph: { title: "Yashodhara Urology Centre & Multispeciality Hospital, Latur", description: "Expert urology, andrology and uro-oncology care in Latur.", url: "/" },
 };
 
 export default function HomePage() {
@@ -47,11 +47,11 @@ export default function HomePage() {
         <div className="container-x grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
           <Reveal>
             <div className="relative aspect-[5/4] overflow-hidden rounded-3xl shadow-xl">
-              <Image src="/images/about-hospital.jpg" alt="Inside Yashodhara Hospital, Latur" fill sizes="(min-width:1024px) 50vw, 100vw" className="object-cover" />
+              <Image src="/images/about-hospital.jpg" alt="Inside Yashodhara Urology Centre & Multispeciality Hospital, Latur" fill sizes="(min-width:1024px) 50vw, 100vw" className="object-cover" />
             </div>
           </Reveal>
           <Reveal delay={100}>
-            <SectionHeading center={false} eyebrow="About Us" title="Yashodhara Urology & Multispeciality Hospital" />
+            <SectionHeading center={false} eyebrow="About Us" title="Yashodhara Urology Centre & Multispeciality Hospital" />
             <p className="-mt-6 leading-relaxed text-slate-600">
               We are dedicated to providing advanced, ethical care with experienced senior urologists and compassionate support for urological, andrological, and related disorders, with availability around the clock. With modern endoscopic technology and a patient-centred approach, we aim to deliver better outcomes and improved quality of life for every patient in Latur and the surrounding region.
             </p>
@@ -63,7 +63,7 @@ export default function HomePage() {
       {/* WHY CHOOSE */}
       <section className="section bg-gradient-to-b from-cream to-white">
         <div className="container-x">
-          <SectionHeading eyebrow="Why Choose Yashodhara" title="Advanced Urological Care with a Personal Touch" />
+          <SectionHeading eyebrow="Why Choose Yashodhara Urology Centre & Multispeciality Hospital" title="Advanced Urological Care with a Personal Touch" />
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {whyChoose.map(({ icon: Icon, title, text }, i) => (
               <Reveal key={title} delay={i * 70}>
@@ -169,7 +169,7 @@ export default function HomePage() {
             </ul>
             <Link href="/contact" className="btn-primary mt-7">Contact Us <ArrowRight size={18} aria-hidden /></Link>
           </div>
-          <MapEmbed src={site.mapsEmbed} title="Yashodhara Hospital location on Google Maps" />
+          <MapEmbed src={site.mapsEmbed} title="Yashodhara Urology Centre & Multispeciality Hospital location on Google Maps" />
         </div>
       </section>
     </>

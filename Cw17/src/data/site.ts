@@ -4,8 +4,8 @@
  * Source: hospital brochure, prescription letterheads and reference design.
  */
 export const site = {
-  name: "Yashodhara Urology Center & Multispeciality Hospital",
-  shortName: "Yashodhara Hospital",
+  name: "Yashodhara Urology Centre & Multispeciality Hospital",
+  shortName: "Yashodhara Urology Centre & Multispeciality Hospital",
   marathiName: "यशोधरा",
   marathiSub: "युरॉलॉजी सेंटर व मल्टीस्पेशालिटी हॉस्पिटल",
   institute: "Yashodhara Institute of Urology, Latur",
@@ -70,7 +70,7 @@ export const doctor = {
   regNo: "1768",
   expertise: [
     "Kidney stone management (PCNL, URSL, ESWL)",
-    "Prostate enlargement surgery (PURIS / TURP / TUIP / TURIS / Leser Surgeries)",
+    "Prostate enlargement surgery (PURIS / TURP / TUIP / TURIS / Laser Surgeries)",
     "Urological cancer diagnosis & treatment",
     "Male infertility & sexual health",
     "Urethral stricture & reconstructive surgery",
@@ -88,5 +88,5 @@ export const nav = [
   { label: "Contact Us", href: "/contact" },
 ];
 
-export const whatsappLink = (text = "Hello, I would like to book an appointment at Yashodhara Hospital, Latur.") =>
+export const whatsappLink = (text = "Hello, I would like to book an appointment at Yashodhara Urology Centre & Multispeciality Hospital, Latur.") =>
   `https://wa.me/${site.whatsappNumber}?text=${encodeURIComponent(text)}`;

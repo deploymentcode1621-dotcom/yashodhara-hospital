@@ -6,8 +6,11 @@ import {
   ArrowRight,
   BadgeCheck,
   CalendarCheck,
+  Award,
   CheckCircle2,
   Gem,
+  MapPin,
+  HeartPulse,
   MessageCircle,
   Phone,
   ShieldCheck,
@@ -15,16 +18,17 @@ import {
 } from "lucide-react";
 import Reveal from "@/components/Reveal";
 import JsonLd from "@/components/JsonLd";
-import { services } from "@/data/content";
-import { doctor } from "@/data/site";
+import CountUp from "@/components/CountUp";
+import { milestones, services } from "@/data/content";
+import { doctor, site } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Urology Services in Latur",
   description:
-    "Kidney stone treatment (PCNL, URSL, ESWL), prostate care, uro-oncology, urethral stricture, male infertility, female and paediatric urology at Yashodhara Hospital, Latur.",
+    "Since 2015, 15,000+ surgeries: kidney stone treatment (PCNL, URSL, ESWL), prostate care, uro-oncology, urethral stricture, male infertility, female and paediatric urology at Yashodhara Urology Centre & Multispeciality Hospital, Latur.",
   alternates: { canonical: "/services" },
   openGraph: {
-    title: "Urology & Andrology Services – Yashodhara Hospital, Latur",
+    title: "Urology & Andrology Services – Yashodhara Urology Centre & Multispeciality Hospital, Latur",
     url: "/services",
   },
 };
@@ -71,21 +75,25 @@ const featured = [
   {
     icon: Gem,
     title: "Kidney Stone Treatment",
+    slug: "kidney-stone",
     text: "Advanced endoscopic management of kidney and ureteric & bladder stones – PCNL, URSL and ESWL – for faster, more comfortable recovery.",
   },
   {
     icon: Activity,
     title: "Prostate Care",
-    text: "Diagnosis and treatment of prostate problems, from medical management to endoscopic surgery such as TURP and Leser surgeries.",
+    slug: "prostate",
+    text: "Diagnosis and treatment of prostate problems, from medical management to endoscopic surgery such as TURP and Laser surgeries.",
   },
   {
     icon: ShieldCheck,
     title: "Uro-Oncology",
+    slug: "uro-oncology",
     text: "Careful diagnosis and treatment of cancers of the urinary tract and male reproductive system, including preventive screening.",
   },
   {
     icon: Stethoscope,
     title: "Male Infertility",
+    slug: "andrology",
     text: "Comprehensive evaluation and treatment of male infertility and sexual health concerns, in a private and respectful setting.",
   },
 ];
@@ -110,9 +118,32 @@ const directory = [
   },
   {
     title: "Advanced Procedures",
-    items: ["PCNL", "URSL", "ESWL","PURIS", "TURP", "TURBT", "Cystoscopy", "Leser surgeries"],
+    items: ["PCNL", "URSL", "ESWL","PURIS", "TURP", "TURBT", "Cystoscopy", "Laser surgeries"],
   },
 ];
+
+/** Which detail page each directory item opens */
+const itemSlug: Record<string, string> = {
+  "Prostate Care": "prostate",
+  "Male Infertility": "andrology",
+  Andrology: "andrology",
+  "General Urology": "general-urology",
+  "Female Urology": "female-urology",
+  Incontinence: "female-urology",
+  "Recurrent UTI": "female-urology",
+  "Undescended Testis": "paediatric",
+  Hypospadias: "paediatric",
+  PUJO: "paediatric",
+  "Posterior Urethral Valve": "paediatric",
+  PCNL: "kidney-stone",
+  URSL: "kidney-stone",
+  ESWL: "kidney-stone",
+  PURIS: "prostate",
+  TURP: "prostate",
+  "Laser surgeries": "prostate",
+  TURBT: "uro-oncology",
+  Cystoscopy: "cystoscopy",
+};
 
 const principles = [
   { n: "01", title: "Accurate Diagnosis", text: "The right treatment starts with the right diagnosis." },
@@ -196,7 +227,6 @@ export default function ServicesPage() {
       </div>
 
       {/* ============ 1. HERO ============ */}
-           {/* ============ 1. HERO (soft) ============ */}
       <section className="relative overflow-hidden bg-gradient-to-b from-cream to-white">
         <div
           aria-hidden
@@ -224,7 +254,8 @@ export default function ServicesPage() {
               {[
                 "Specialist-led care",
                 "Advanced endoscopic procedures",
-                "Serving Latur since 2015",
+                "Serving since 2015",
+                "15,000+ surgeries",
               ].map((t) => (
                 <li key={t} className="flex items-center gap-2">
                   <CheckCircle2 size={18} className="shrink-0 text-accent-600" aria-hidden />
@@ -260,14 +291,15 @@ export default function ServicesPage() {
               </p>
               <ul className="mt-3 divide-y divide-plum-100">
                 {[
-                  { label: "Kidney stones", href: "#core" },
-                  { label: "Prostate problems", href: "#core" },
-                  { label: "Cancer care (uro-oncology)", href: "#core" },
-                  { label: "Male infertility & sexual health", href: "#core" },
-                  { label: "Women's & children's urology", href: "#treatments" },
+                  { label: "Kidney stones", href: "/services/kidney-stone" },
+                  { label: "Prostate problems", href: "/services/prostate" },
+                  { label: "Cancer care (uro-oncology)", href: "/services/uro-oncology" },
+                  { label: "Male infertility & sexual health", href: "/services/andrology" },
+                  { label: "Women's urology", href: "/services/female-urology" },
+                  { label: "Children's urology", href: "/services/paediatric" },
                 ].map((l) => (
                   <li key={l.label}>
-                    <a
+                    <Link
                       href={l.href}
                       className="group flex items-center justify-between gap-4 py-3.5 text-slate-700 transition duration-200 hover:text-plum-800"
                     >
@@ -279,11 +311,111 @@ export default function ServicesPage() {
                         className="shrink-0 text-plum-300 transition group-hover:text-accent-600"
                         aria-hidden
                       />
-                    </a>
+                    </Link>
                   </li>
                 ))}
               </ul>
             </aside>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* ============ 1b. LEGACY / TRUST ============ */}
+      <section
+        aria-labelledby="legacy-heading"
+        className="relative overflow-hidden bg-gradient-to-br from-plum-900 via-plum-800 to-plum-700 py-20 text-white md:py-28"
+      >
+        <div aria-hidden className="pointer-events-none absolute -right-32 -top-32 h-[28rem] w-[28rem] rounded-full bg-accent/15 blur-3xl" />
+        <div aria-hidden className="pointer-events-none absolute -bottom-40 -left-24 h-96 w-96 rounded-full bg-plum-500/40 blur-3xl" />
+        <div className="container-x relative">
+          <Reveal>
+            <p className="flex items-center gap-3 text-xs font-bold uppercase tracking-[0.25em] text-accent">
+              <span aria-hidden className="h-px w-10 bg-accent" /> A Legacy of Trust Since {milestones.since}
+            </p>
+            <h2 id="legacy-heading" className="mt-4 max-w-3xl text-3xl font-extrabold leading-tight md:text-5xl">
+              Over a decade of healing. <span className="text-accent">Thousands of lives</span> made better.
+            </h2>
+            <p className="mt-5 max-w-2xl text-lg leading-relaxed text-plum-100">
+              Since {milestones.since}, {site.name} has been the trusted name for
+              advanced urology care across Marathwada and beyond – with families
+              travelling from district after district for specialist treatment.
+            </p>
+          </Reveal>
+
+          <div className="mt-14 grid items-stretch gap-6 lg:grid-cols-[1.4fr_1fr]">
+            {/* Big surgery counter */}
+            <Reveal>
+              <div className="relative flex h-full flex-col justify-center overflow-hidden rounded-3xl border border-white/15 bg-white/5 p-8 backdrop-blur-sm md:p-12">
+                <Award aria-hidden className="absolute -right-6 -top-6 h-40 w-40 text-white/5" />
+                <p className="text-sm font-bold uppercase tracking-[0.2em] text-plum-100">
+                  Successful Surgeries
+                </p>
+                <p className="mt-3 bg-gradient-to-r from-accent via-amber-300 to-accent bg-clip-text text-6xl font-black leading-none text-transparent sm:text-7xl md:text-8xl lg:text-9xl">
+                  <CountUp end={milestones.surgeries} suffix="+" duration={2500} />
+                </p>
+                <p className="mt-5 max-w-lg text-plum-100">
+                  More than {milestones.surgeries.toLocaleString("en-IN")} urological
+                  surgeries – from kidney stones and prostate to cancer and
+                  reconstructive procedures – performed with care and precision.
+                </p>
+              </div>
+            </Reveal>
+
+            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-1">
+              <Reveal delay={100}>
+                <div className="flex h-full items-center gap-5 rounded-3xl bg-white p-7 text-plum-900 shadow-2xl">
+                  <span className="grid h-16 w-16 shrink-0 place-items-center rounded-2xl bg-accent text-plum-900">
+                    <CalendarCheck size={30} aria-hidden />
+                  </span>
+                  <div>
+                    <p className="text-4xl font-extrabold leading-none md:text-5xl">
+                      <CountUp end={milestones.since} group={false} duration={1500} />
+                    </p>
+                    <p className="mt-2 text-sm font-semibold uppercase tracking-wider text-slate-500">
+                      Serving patients since
+                    </p>
+                  </div>
+                </div>
+              </Reveal>
+              <Reveal delay={200}>
+                <div className="flex h-full items-center gap-5 rounded-3xl bg-white p-7 text-plum-900 shadow-2xl">
+                  <span className="grid h-16 w-16 shrink-0 place-items-center rounded-2xl bg-plum-700 text-white">
+                    <HeartPulse size={30} aria-hidden />
+                  </span>
+                  <div>
+                    <p className="text-4xl font-extrabold leading-none md:text-5xl">
+                      <CountUp end={milestones.districts.length} suffix="+" duration={1500} />
+                    </p>
+                    <p className="mt-2 text-sm font-semibold uppercase tracking-wider text-slate-500">
+                      Districts we serve
+                    </p>
+                  </div>
+                </div>
+              </Reveal>
+            </div>
+          </div>
+
+          {/* Districts */}
+          <Reveal delay={150}>
+            <div className="mt-6 rounded-3xl border border-white/15 bg-white/5 p-8 backdrop-blur-sm md:p-10">
+              <p className="text-sm font-bold uppercase tracking-[0.2em] text-plum-100">
+                Patients trust us from
+              </p>
+              <ul className="mt-5 flex flex-wrap gap-3">
+                {milestones.districts.map((d) => (
+                  <li
+                    key={d}
+                    className="inline-flex items-center gap-2 rounded-full border border-accent/40 bg-white/10 px-5 py-2.5 text-base font-bold text-white transition duration-200 hover:-translate-y-0.5 hover:bg-accent hover:text-plum-900 md:text-lg"
+                  >
+                    <MapPin size={18} aria-hidden /> {d}
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-5 text-sm text-plum-100">
+                …and many more towns and villages across Maharashtra and the
+                neighbouring border region.
+              </p>
+            </div>
           </Reveal>
         </div>
       </section>
@@ -300,7 +432,7 @@ export default function ServicesPage() {
           </Reveal>
 
           <div className="mt-12 grid gap-6 md:grid-cols-2">
-            {featured.map(({ icon: Icon, title, text }, i) => (
+            {featured.map(({ icon: Icon, title, slug, text }, i) => (
               <Reveal key={title} delay={(i % 2) * 100}>
                 <article className="group relative flex h-full flex-col overflow-hidden rounded-3xl border border-plum-100 bg-white p-8 shadow-md transition duration-300 hover:-translate-y-1.5 hover:shadow-2xl md:p-10">
                   <span
@@ -319,12 +451,13 @@ export default function ServicesPage() {
                   <p className="relative mt-4 max-w-md leading-relaxed text-slate-600">
                     {text}
                   </p>
-                  <a
-                    href="#treatments"
-                    className="relative mt-auto inline-flex items-center gap-1.5 pt-6 text-sm font-bold text-plum-700 transition-all group-hover:gap-3"
+                  <Link
+                    href={`/services/${slug}`}
+                    className="mt-auto inline-flex items-center gap-1.5 pt-6 text-sm font-bold text-plum-700 transition-all after:absolute after:inset-0 after:content-[''] group-hover:gap-3"
+                    aria-label={`Learn more about ${title}`}
                   >
                     Learn More <ArrowRight size={16} aria-hidden />
-                  </a>
+                  </Link>
                 </article>
               </Reveal>
             ))}
@@ -356,22 +489,59 @@ export default function ServicesPage() {
                   <h3 className="text-xl font-bold text-plum-900">{cat.title}</h3>
                   <span aria-hidden className="mt-3 block h-0.5 w-10 bg-accent" />
                   <ol className="mt-5 divide-y divide-plum-100">
-                    {cat.items.map((item, j) => (
-                      <li
-                        key={item}
-                        className="group flex items-baseline gap-3 py-3 text-slate-700 transition duration-200 hover:translate-x-1 hover:text-plum-800"
-                      >
-                        <span className="w-6 text-xs font-bold text-plum-300 transition-colors group-hover:text-accent-600">
-                          {String(j + 1).padStart(2, "0")}
-                        </span>
-                        {item}
-                      </li>
-                    ))}
+                    {cat.items.map((item, j) => {
+                      const inner = (
+                        <>
+                          <span className="w-6 text-xs font-bold text-plum-300 transition-colors group-hover:text-accent-600">
+                            {String(j + 1).padStart(2, "0")}
+                          </span>
+                          {item}
+                        </>
+                      );
+                      const cls =
+                        "group flex items-baseline gap-3 py-3 text-slate-700 transition duration-200 hover:translate-x-1 hover:text-plum-800";
+                      return (
+                        <li key={item}>
+                          {itemSlug[item] ? (
+                            <Link href={`/services/${itemSlug[item]}`} className={cls}>
+                              {inner}
+                            </Link>
+                          ) : (
+                            <span className={cls}>{inner}</span>
+                          )}
+                        </li>
+                      );
+                    })}
                   </ol>
                 </section>
               </Reveal>
             ))}
           </div>
+
+          <Reveal>
+            <h3 className="mt-20 text-2xl font-bold text-plum-900">Explore all services</h3>
+            <span aria-hidden className="mt-3 block h-0.5 w-10 bg-accent" />
+          </Reveal>
+          <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+            {services.map((s, i) => {
+              const SIcon = s.icon;
+              return (
+                <li key={s.slug}>
+                  <Reveal delay={(i % 5) * 60}>
+                    <Link
+                      href={`/services/${s.slug}`}
+                      className="group flex h-full items-center gap-3 rounded-2xl border border-plum-100 bg-white p-4 shadow-sm transition duration-300 hover:-translate-y-1 hover:border-accent hover:shadow-lg"
+                    >
+                      <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-plum-50 text-plum-700 transition group-hover:bg-plum-700 group-hover:text-white">
+                        <SIcon size={22} aria-hidden />
+                      </span>
+                      <span className="text-sm font-bold leading-snug text-plum-900">{s.title}</span>
+                    </Link>
+                  </Reveal>
+                </li>
+              );
+            })}
+          </ul>
         </div>
       </section>
 

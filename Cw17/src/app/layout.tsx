@@ -10,9 +10,9 @@ export const viewport: Viewport = { themeColor: "#4f1f63", width: "device-width"
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: "Yashodhara Urology & Multispeciality Hospital, Latur | Urologist in Latur", template: "%s | Yashodhara Hospital, Latur" },
-  description: "Yashodhara Urology Center & Multispeciality Hospital, Ambajogai Road, Latur – kidney stone, prostate, male infertility, uro-oncology and paediatric urology care by Dr. Dhiraj Hedda.",
-  keywords: ["urologist in Latur", "kidney stone treatment Latur", "andrology Latur", "Yashodhara Hospital Latur", "dental clinic Latur"],
+  title: { default: "Yashodhara Urology Centre & Multispeciality Hospital, Latur | Urologist in Latur", template: "%s | Yashodhara Urology Centre & Multispeciality Hospital, Latur" },
+  description: "Yashodhara Urology Centre & Multispeciality Hospital, Ambajogai Road, Latur – kidney stone, prostate, male infertility, uro-oncology and paediatric urology care by Dr. Dhiraj Hedda.",
+  keywords: ["urologist in Latur", "kidney stone treatment Latur", "andrology Latur", "Yashodhara Urology Centre Latur", "Yashodhara Hospital Latur", "dental clinic Latur"],
   icons: { icon: "/icons/icon-192.png", apple: "/icons/icon-192.png" },
   openGraph: { type: "website", locale: "en_IN", siteName: site.shortName, images: [{ url: "/images/og-image.webp", width: 1200, height: 630, alt: site.name }] },
   twitter: { card: "summary_large_image" },

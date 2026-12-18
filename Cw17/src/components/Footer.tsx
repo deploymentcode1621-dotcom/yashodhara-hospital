@@ -29,7 +29,7 @@ export default function Footer() {
         <div>
           <h2 className="mb-4 text-lg font-bold text-white">Our Services</h2>
           <ul className="space-y-2 text-sm">
-            {services.slice(0, 7).map((s) => (<li key={s.slug}><Link href={`/services#${s.slug}`} className="hover:text-accent">{s.title}</Link></li>))}
+            {services.slice(0, 7).map((s) => (<li key={s.slug}><Link href={`/services/${s.slug}`} className="hover:text-accent">{s.title}</Link></li>))}
             <li><Link href="/dental-clinic" className="hover:text-accent">Dental Clinic</Link></li>
           </ul>
         </div>

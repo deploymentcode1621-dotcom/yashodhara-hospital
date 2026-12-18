@@ -8,9 +8,9 @@ import { gallery } from "@/data/content";
 
 export const metadata: Metadata = {
   title: "Photo Gallery",
-  description: "Photo gallery of Yashodhara Urology & Multispeciality Hospital and Dental Clinic, Latur – hospital, facilities and procedures.",
+  description: "Photo gallery of Yashodhara Urology Centre & Multispeciality Hospital and Dental Clinic, Latur – hospital, facilities and procedures.",
   alternates: { canonical: "/gallery" },
-  openGraph: { title: "Gallery – Yashodhara Hospital, Latur", url: "/gallery" },
+  openGraph: { title: "Gallery – Yashodhara Urology Centre & Multispeciality Hospital, Latur", url: "/gallery" },
 };
 
 /* ------------------------------------------------------------------ */
@@ -135,8 +135,8 @@ export default function GalleryPage() {
 
           <h1 className="max-w-2xl text-5xl font-extrabold leading-tight text-white lg:text-7xl">
             Experience
-            <span className="block text-accent">
-              Yashodhara
+            <span className="my-2 block text-3xl leading-tight text-accent lg:text-5xl">
+              Yashodhara Urology Centre &amp; Multispeciality Hospital
             </span>
             Through Pictures
           </h1>
@@ -297,7 +297,7 @@ export default function GalleryPage() {
           <Reveal className="min-w-0 lg:col-span-4 lg:sticky lg:top-28 lg:self-start">
             <p className="mb-2 text-xs font-bold uppercase tracking-[0.2em] text-brand-red">The story in pictures</p>
             <h2 className="text-3xl font-extrabold leading-tight text-plum-900 md:text-4xl">A visit, step by step</h2>
-            <p className="mt-4 leading-relaxed text-slate-600">From the front door to the treatment room, this is what a visit to Yashodhara Hospital looks like.</p>
+            <p className="mt-4 leading-relaxed text-slate-600">From the front door to the treatment room, this is what a visit to Yashodhara Urology Centre & Multispeciality Hospital looks like.</p>
           </Reveal>
           <div className="min-w-0 space-y-12 lg:col-span-8 lg:space-y-16">
             {story.map((c, i) => (

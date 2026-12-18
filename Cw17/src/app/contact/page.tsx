@@ -22,7 +22,7 @@ import { site } from "@/data/site";
 export const metadata: Metadata = {
   title: "Contact Us & Book Appointment",
   description:
-    "Contact Yashodhara Urology Hospital, Ambajogai Road, Latur.",
+    "Contact Yashodhara Urology Centre & Multispeciality Hospital, Ambajogai Road, Latur.",
 };
 
 export default function ContactPage() {
@@ -247,7 +247,7 @@ export default function ContactPage() {
           <div className="grid gap-8 lg:grid-cols-[1.5fr_.8fr]">
             <MapEmbed
               src={site.mapsEmbed}
-              title="Yashodhara Hospital"
+              title="Yashodhara Urology Centre & Multispeciality Hospital"
             />
 
             <div className="rounded-3xl bg-white p-8 shadow-lg">
