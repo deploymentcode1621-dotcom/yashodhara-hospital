@@ -53,7 +53,7 @@ export default function HomePage() {
           <Reveal delay={100}>
             <SectionHeading center={false} eyebrow="About Us" title="Yashodhara Urology & Multispeciality Hospital" />
             <p className="-mt-6 leading-relaxed text-slate-600">
-              We are dedicated to providing advanced, ethical and compassionate care for urological, andrological and related disorders. With modern endoscopic technology and a patient-centred approach, we aim to deliver better outcomes and improved quality of life for every patient in Latur and the surrounding region.
+              We are dedicated to providing advanced, ethical care with experienced senior urologists and compassionate support for urological, andrological, and related disorders, with availability around the clock. With modern endoscopic technology and a patient-centred approach, we aim to deliver better outcomes and improved quality of life for every patient in Latur and the surrounding region.
             </p>
             <Link href="/about" className="btn-primary mt-6">Read More <ArrowRight size={18} aria-hidden /></Link>
           </Reveal>
