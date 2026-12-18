@@ -71,7 +71,7 @@ const featured = [
   {
     icon: Gem,
     title: "Kidney Stone Treatment",
-    text: "Advanced endoscopic management of kidney and ureteric stones – PCNL, URSL and ESWL – for faster, more comfortable recovery.",
+    text: "Advanced endoscopic management of kidney and ureteric & bladder stones – PCNL, URSL and ESWL – for faster, more comfortable recovery.",
   },
   {
     icon: Activity,
@@ -110,7 +110,7 @@ const directory = [
   },
   {
     title: "Advanced Procedures",
-    items: ["PCNL", "URSL", "ESWL", "TURP", "TURBT", "Cystoscopy"],
+    items: ["PCNL", "URSL", "ESWL","PURIS", "TURP", "TURBT", "Cystoscopy"],
   },
 ];
 

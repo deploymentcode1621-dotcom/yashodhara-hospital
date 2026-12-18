@@ -18,7 +18,7 @@ export const services: Service[] = [
   {
     slug: "prostate", title: "Prostate Clinic", icon: Activity, group: "Urology",
     short: "Diagnosis and treatment of prostate problems, with medical and endoscopic options.",
-    points: ["Medical management & screening", "Endoscopic surgery: TURP / TUIP / TURIS (PKRP / PKEP)", "Treatment of prostate enlargement (BPH)"],
+    points: ["Medical management & screening", "Endoscopic surgery: PURIS / TURP / TUIP / TURIS (PKRP / PKEP)", "Treatment of prostate enlargement (BPH)"],
   },
   {
     slug: "uro-oncology", title: "Uro-Oncology", icon: ShieldPlus, group: "Uro-Oncology",
@@ -71,7 +71,7 @@ export const quickCategories = [
 
 export const whyChoose = [
   { icon: Stethoscope, title: "Specialist Expertise", text: "Consultant urologist, andrologist and uro-oncologist with M.Ch. (Urology) from T.N.M.C. & Nair Hospital, Mumbai." },
-  { icon: Microscope, title: "Advanced Endoscopic Care", text: "PCNL, URSL, ESWL, TURP and other minimally invasive procedures for faster recovery." },
+  { icon: Microscope, title: "Advanced Endoscopic Care", text: "PCNL, URSL, ESWL, PURIS, TURP and other minimally invasive procedures for faster recovery." },
   { icon: Layers, title: "Complete Genitourinary Care", text: "Urology, andrology, female and paediatric urology, and uro-oncology under one roof." },
   { icon: Clock, title: "Serving Latur Since 2015", text: "More than a decade of dedicated urological care for patients of Latur and nearby districts." },
   { icon: Sparkles, title: "Clean & Safe Environment", text: "A hygienic, patient-friendly hospital focused on comfort and safety." },

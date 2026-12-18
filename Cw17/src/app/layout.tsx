@@ -26,7 +26,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <JsonLd data={{
           "@context": "https://schema.org", "@type": "Hospital", name: site.name, url: site.url, image: `${site.url}/images/og-image.webp`,
           telephone: ["+912382227850", "+919021186939"], email: site.email,
-          address: { "@type": "PostalAddress", streetAddress: "Bus Stand No. 2 Samor, Behind Yashoda Theatre, Juna Renapur Naka, Ambajogai Road", addressLocality: "Latur", addressRegion: "Maharashtra", addressCountry: "IN" },
+          address: { "@type": "PostalAddress", streetAddress: "Infront of Bus Stand No. 2, Behind Yashoda Theatre, Old Renapur Naka, Ambajogai Road", addressLocality: "Latur", addressRegion: "Maharashtra", addressCountry: "IN" },
           medicalSpecialty: ["Urology"],
           openingHoursSpecification: [{ "@type": "OpeningHoursSpecification", dayOfWeek: ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], opens: "09:00", closes: "20:00" }],
         }} />

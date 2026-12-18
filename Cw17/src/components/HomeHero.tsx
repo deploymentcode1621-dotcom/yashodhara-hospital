@@ -54,8 +54,8 @@ export default function HomeHero() {
   const [paused, setPaused] = useState(false);
   const now = useClock();
 
-  const years = useCount(11);
-  const procedures = useCount(3);
+  const years = useCount(15);
+  const procedures = useCount(2015);
   const days = useCount(6);
 
   // auto-advance specialities
@@ -78,7 +78,7 @@ export default function HomeHero() {
   const t = now ? istParts(now) : null;
   const sunday = t?.weekday === "Sunday";
   const open = !!t && !sunday && t.h >= 9 && t.h < 20;
-  const statusLabel = !t ? "Mon – Sat · 9 AM – 8 PM" : open ? "Open now · until 8 PM" : sunday ? "Sunday · by appointment" : "Closed now · opens 9 AM";
+  const statusLabel = !t ? "Mon – Sat · 9 AM – 9 PM" : open ? "Open now · until 9 PM" : sunday ? "Sunday · by appointment" : "Closed now · opens 9 AM";
   const h12 = t ? t.h % 12 || 12 : 0;
   const ampm = t ? (t.h >= 12 ? "PM" : "AM") : "";
 
@@ -162,7 +162,7 @@ export default function HomeHero() {
           <dl className="mt-10 grid max-w-lg grid-cols-3 divide-x divide-plum-100 rounded-2xl border border-plum-100 bg-white/70 py-4 shadow-sm backdrop-blur">
             {[
               { v: `${years}+`, l: "Years of urological care" },
-              { v: `${procedures}`, l: "Advanced stone procedures" },
+              { v: `${procedures}`, l: "Established in" },
               { v: `${days}`, l: "Days open every week" },
             ].map((s) => (
               <div key={s.l} className="px-4 text-center">

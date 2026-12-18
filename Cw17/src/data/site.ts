@@ -21,8 +21,8 @@ export const site = {
   email: "yashodharauroconsult@gmail.com", // from reference design – please confirm
   // Address
   addressLines: [
-    "Bus Stand No. 2 Samor, Behind Yashoda Theatre,",
-    "Juna Renapur Naka, Ambajogai Road,",
+    "Infront of Bus Stand No. 2, Behind Yashoda Theatre,",
+    "Old Renapur Naka, Ambajogai Road,",
     "Latur, Maharashtra",
   ],
   addressShort: "Ambajogai Road, Latur, Maharashtra",
@@ -37,7 +37,7 @@ export const site = {
     { day: "Monday – Saturday", time: "9:00 AM – 8:00 PM" },
     { day: "Sunday", time: "By Appointment" },
   ],
-  yearsBadge: "11 Years of Service (2015 – 2025)",
+  yearsBadge: "15 Years of Service (2015 – 2025)",
   // Social links – leave empty until real accounts exist (nothing is shown for empty values)
   social: { facebook: "", instagram: "", youtube: "" },
 };
@@ -70,7 +70,7 @@ export const doctor = {
   regNo: "1768",
   expertise: [
     "Kidney stone management (PCNL, URSL, ESWL)",
-    "Prostate enlargement surgery (TURP / TUIP / TURIS)",
+    "Prostate enlargement surgery (PURIS / TURP / TUIP / TURIS)",
     "Urological cancer diagnosis & treatment",
     "Male infertility & sexual health",
     "Urethral stricture & reconstructive surgery",

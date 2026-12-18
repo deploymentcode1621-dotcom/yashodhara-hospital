@@ -93,7 +93,7 @@ const principles = [
   {
     n: "02",
     title: "Advanced & Minimally Invasive Care",
-    text: "Endoscopic procedures such as PCNL, URSL, ESWL and TURP for faster recovery.",
+    text: "Endoscopic procedures such as PCNL, URSL, ESWL, PURIS and TURP for faster recovery.",
   },
   {
     n: "03",
@@ -206,7 +206,7 @@ export default function AboutPage() {
               </div>
               <div className="absolute -bottom-6 left-4 rounded-2xl bg-white px-5 py-4 shadow-xl sm:left-auto sm:-right-4">
                 <p className="text-2xl font-extrabold leading-none text-plum-800">
-                  11+ Years
+                  15+ Years
                 </p>
                 <p className="mt-1 text-xs font-semibold uppercase tracking-wider text-slate-500">
                   Serving Latur
