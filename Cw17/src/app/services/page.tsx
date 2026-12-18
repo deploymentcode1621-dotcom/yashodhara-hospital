@@ -76,7 +76,7 @@ const featured = [
   {
     icon: Activity,
     title: "Prostate Care",
-    text: "Diagnosis and treatment of prostate problems, from medical management to endoscopic surgery such as TURP.",
+    text: "Diagnosis and treatment of prostate problems, from medical management to endoscopic surgery such as TURP and Leser surgeries.",
   },
   {
     icon: ShieldCheck,
@@ -110,7 +110,7 @@ const directory = [
   },
   {
     title: "Advanced Procedures",
-    items: ["PCNL", "URSL", "ESWL","PURIS", "TURP", "TURBT", "Cystoscopy"],
+    items: ["PCNL", "URSL", "ESWL","PURIS", "TURP", "TURBT", "Cystoscopy", "Leser surgeries"],
   },
 ];
 

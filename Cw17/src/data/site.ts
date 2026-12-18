@@ -70,7 +70,7 @@ export const doctor = {
   regNo: "1768",
   expertise: [
     "Kidney stone management (PCNL, URSL, ESWL)",
-    "Prostate enlargement surgery (PURIS / TURP / TUIP / TURIS)",
+    "Prostate enlargement surgery (PURIS / TURP / TUIP / TURIS / Leser Surgeries)",
     "Urological cancer diagnosis & treatment",
     "Male infertility & sexual health",
     "Urethral stricture & reconstructive surgery",

@@ -93,7 +93,7 @@ const principles = [
   {
     n: "02",
     title: "Advanced & Minimally Invasive Care",
-    text: "Endoscopic procedures such as PCNL, URSL, ESWL, PURIS and TURP for faster recovery.",
+    text: "Endoscopic procedures such as PCNL, URSL, ESWL, PURIS, TURP and Leser sugeries for faster recovery.",
   },
   {
     n: "03",
